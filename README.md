@@ -8,6 +8,17 @@ Standalone migration-wave planning service with deterministic risk scoring and r
 - Produces a concrete decision: `proceed`, `hold`, or `rollback`.
 - Returns explicit reasons and recommended next action.
 
+## Diagram
+
+This is the compact operator-view of the service:
+
+![Migration Wave Planner diagram](./docs/migration-wave-planner-diagram.png)
+
+Editable sources:
+
+- Mermaid source: [./docs/migration-wave-planner.mmd](./docs/migration-wave-planner.mmd)
+- Excalidraw-style SVG export: [./docs/migration-wave-planner-diagram.svg](./docs/migration-wave-planner-diagram.svg)
+
 ## Run locally
 
 ```bash

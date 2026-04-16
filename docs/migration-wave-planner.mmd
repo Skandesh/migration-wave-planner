@@ -1,0 +1,47 @@
+---
+config:
+  theme: base
+  look: handDrawn
+  layout: elk
+  flowchart:
+    curve: basis
+  themeVariables:
+    background: "#05070a"
+    fontFamily: "Arial, sans-serif"
+    fontSize: "13px"
+    primaryColor: "#0d1117"
+    primaryBorderColor: "#94a3b8"
+    primaryTextColor: "#e5e7eb"
+    lineColor: "#94a3b8"
+    clusterBkg: "#05070a"
+    clusterBorder: "#475569"
+---
+flowchart LR
+    A["Blast"]
+    B["Health"]
+    C["Safety"]
+    D["Model&nbsp;&nbsp;"]
+    E["Risk + rollback&nbsp;&nbsp;"]
+    F{"Call&nbsp;"}
+    G["Proceed&nbsp;&nbsp;"]
+    H["Hold&nbsp;&nbsp;"]
+    I["Revert&nbsp;&nbsp;"]
+
+    A --> D
+    B --> D
+    C --> D
+    D --> E
+    E --> F
+    F -->|low| G
+    F -->|mid| H
+    F -->|high| I
+
+    classDef neutral fill:#0d1117,stroke:#94a3b8,color:#e5e7eb;
+    classDef good fill:#0a1610,stroke:#22c55e,color:#e5e7eb;
+    classDef warn fill:#181206,stroke:#f59e0b,color:#e5e7eb;
+    classDef bad fill:#1a0c10,stroke:#fb7185,color:#e5e7eb;
+
+    class A,B,C,D,E,F neutral;
+    class G good;
+    class H warn;
+    class I bad;
